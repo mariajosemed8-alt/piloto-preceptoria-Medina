@@ -1,6 +1,6 @@
-# Datos del estudiante
+# Datos del estudiante 
 
-- **Apellido y nombre:**
+- **Apellido y nombre:** Medina Godoy Maria Jose
 - **Carrera:** Tecnicatura Superior en Preceptoría
 - **Cohorte / turno:**
-- **Fecha:**
+- **Fecha:** 08-12-26
